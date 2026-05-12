@@ -1,0 +1,11 @@
+state,district,constituency,electionType,phase,reporting,winner,party,alliance,runnerUp,runnerUpParty,votes,previousVotes,voteShare,previousVoteShare,margin,previousMargin,turnout,previousTurnout,notaShare,boothsReporting,totalBooths
+Uttar Pradesh,Varanasi,Varanasi,Lok Sabha,Phase 7,100,Arvind Narayan,BJP,NDA,Sana Qureshi,INC,612438,674664,54.1,63.6,138412,479505,58.4,57.1,0.7,1909,1909
+West Bengal,South 24 Parganas,Diamond Harbour,Lok Sabha,Phase 7,98,Anik Bandyopadhyay,AITC,Regional,Ritwik Sen,BJP,791402,610431,57.8,51.4,286104,320594,79.2,81.1,0.9,2818,2875
+Maharashtra,Pune,Baramati,Lok Sabha,Phase 3,100,Meera Pawar,NCP-SP,INDIA,Kavita Deshmukh,NCP,655812,686714,48.7,52.6,48761,155774,62.4,61.7,0.5,2226,2226
+Tamil Nadu,Coimbatore,Coimbatore,Lok Sabha,Phase 1,100,R. Karthikeyan,DMK,INDIA,M. Gopinath,BJP,568916,571150,45.3,45.7,98720,179143,65.9,63.8,1.1,2059,2059
+Bihar,Patna,Patna Sahib,Lok Sabha,Phase 7,96,Prakash Singh,BJP,NDA,Aman Sinha,INC,499325,607506,48.2,61.9,71344,284657,51.7,45.8,1.4,1984,2067
+Karnataka,Bengaluru Urban,Bengaluru South,Lok Sabha,Phase 2,100,Nikhil Rao,BJP,NDA,Ananya Reddy,INC,758230,739229,53.6,62.2,202133,331192,54.3,53.4,0.8,2148,2148
+Delhi,New Delhi,New Delhi,Lok Sabha,Phase 6,100,Dev Malhotra,BJP,NDA,Rhea Sharma,AAP,453118,504206,50.6,54.8,36218,256504,56.1,56.9,0.6,1511,1511
+Kerala,Thiruvananthapuram,Thiruvananthapuram,Lok Sabha,Phase 2,100,Shashi Menon,INC,INDIA,Rajeev Pillai,BJP,422291,416131,37.9,41.2,16142,99989,66.8,73.7,0.4,1633,1633
+Gujarat,Surat,Surat,Lok Sabha,Phase 3,100,Hemant Shah,BJP,NDA,Uncontested,None,0,795651,100,74.5,0,548230,0,64.7,0,0,1928
+Assam,Dibrugarh,Dibrugarh,Lok Sabha,Phase 1,93,Tapan Gogoi,BJP,NDA,Lurinjyoti Baruah,AJP,642880,659583,50.8,64.9,96824,364566,76.4,77.3,0.7,1856,1995

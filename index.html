@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Indian Election Insights</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Workspace navigation">
+        <div class="brand">
+          <span class="brand-mark">IE</span>
+          <div>
+            <p>Indian Election</p>
+            <strong>Insights</strong>
+          </div>
+        </div>
+
+        <nav class="nav-list">
+          <a class="active" href="#overview">Overview</a>
+          <a href="#map">Map</a>
+          <a href="#constituencies">Constituencies</a>
+          <a href="#monitoring">Monitoring</a>
+          <a href="#upload">Upload</a>
+        </nav>
+
+        <section class="source-panel">
+          <p class="eyebrow">Data Status</p>
+          <strong id="data-status-title">Sample data loaded</strong>
+          <span id="data-status-copy">Use Upload to test your own CSV without touching the source files.</span>
+        </section>
+      </aside>
+
+      <main class="main-content">
+        <header class="page-header" id="overview">
+          <div>
+            <p class="eyebrow">Election Intelligence Dashboard</p>
+            <h1>Understand what changed, where it changed, and why it matters.</h1>
+          </div>
+          <div class="header-actions">
+            <button class="icon-button" id="reset-data" type="button" title="Reset sample data" aria-label="Reset sample data">
+              <span aria-hidden="true">↺</span>
+            </button>
+            <a class="primary-action" href="#upload">Import CSV</a>
+          </div>
+        </header>
+
+        <section class="filter-bar" aria-label="Dashboard filters">
+          <label>
+            <span>State</span>
+            <select id="state-filter"></select>
+          </label>
+          <label>
+            <span>Election</span>
+            <select id="type-filter"></select>
+          </label>
+          <label>
+            <span>Alliance</span>
+            <select id="alliance-filter"></select>
+          </label>
+          <label>
+            <span>Risk</span>
+            <select id="risk-filter"></select>
+          </label>
+          <label class="search-field">
+            <span>Search</span>
+            <input id="search-filter" type="search" placeholder="Constituency, party, district" />
+          </label>
+        </section>
+
+        <section class="metric-grid" id="metrics" aria-label="Key metrics"></section>
+
+        <section class="dashboard-grid">
+          <article class="panel wide-panel" id="map">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Constituency Map Board</p>
+                <h2>Competitiveness and alliance spread</h2>
+              </div>
+              <span class="live-pill" id="visible-count">0 seats</span>
+            </div>
+            <div class="map-board" id="map-board" aria-label="Constituency map board"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Plain-English Insights</p>
+                <h2>What needs attention</h2>
+              </div>
+            </div>
+            <div class="insight-list" id="insight-list"></div>
+          </article>
+        </section>
+
+        <section class="dashboard-grid">
+          <article class="panel" id="monitoring">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Monitoring Queue</p>
+                <h2>Seats to watch</h2>
+              </div>
+            </div>
+            <div class="watch-list" id="watch-list"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Trend View</p>
+                <h2>Vote share swing</h2>
+              </div>
+            </div>
+            <div class="bar-chart" id="swing-chart" aria-label="Vote share swing chart"></div>
+          </article>
+        </section>
+
+        <section class="panel table-panel" id="constituencies">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Constituency Explorer</p>
+              <h2>Seat-level facts</h2>
+            </div>
+          </div>
+          <div class="table-shell">
+            <table>
+              <thead>
+                <tr>
+                  <th>Constituency</th>
+                  <th>Winner</th>
+                  <th>Alliance</th>
+                  <th>Vote Share</th>
+                  <th>Swing</th>
+                  <th>Turnout</th>
+                  <th>Margin</th>
+                  <th>Risk</th>
+                </tr>
+              </thead>
+              <tbody id="results-table"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel upload-panel" id="upload">
+          <div>
+            <p class="eyebrow">CSV Upload</p>
+            <h2>Bring your own result file</h2>
+            <p>
+              Upload a CSV with the same columns as the sample. The dashboard recalculates every insight locally in your browser.
+            </p>
+          </div>
+          <div class="upload-box">
+            <input id="csv-upload" type="file" accept=".csv,text/csv" />
+            <a class="secondary-action" href="data/sample-results.csv" download>Download sample CSV</a>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <template id="empty-template">
+      <div class="empty-state">
+        <strong>No constituencies match these filters.</strong>
+        <span>Try clearing one filter or resetting the sample data.</span>
+      </div>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
